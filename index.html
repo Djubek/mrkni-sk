@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="sk">
+<html lang="sk" class="face">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -10,287 +10,278 @@
 <meta property="og:locale" content="sk_SK">
 <meta property="og:site_name" content="Mrkni">
 <meta property="og:url" content="https://mrkni.sk/">
-<meta property="og:title" content="E-shopy a weby, na ktoré sa oplatí mrknúť">
+<meta property="og:title" content="Mrknite na svoj nový e-shop alebo web skôr, než zaplatíte">
 <meta property="og:description" content="Shoptet špecialista pre Bratislavu, Oravu a celé Slovensko. E-shopy na kľúč, vlastné vyhľadávanie bez mesačných poplatkov, prechod na Shoptet, firemné weby a rezervácie. Ukážku uvidíte ešte pred dohodou.">
 <meta property="og:image" content="https://mrkni.sk/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FF5B2E">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Mrkni", "url": "https://mrkni.sk/", "description": "Shoptet špecialista pre Bratislavu, Oravu a celé Slovensko. E-shopy na kľúč, vlastné vyhľadávanie bez mesačných poplatkov, prechod na Shoptet, firemné weby a rezervácie. Ukážku uvidíte ešte pred dohodou.", "email": "info@mrkni.sk", "telephone": "+421944419284", "image": "https://mrkni.sk/share.jpg", "logo": "https://mrkni.sk/assets/brand/mrkni-horizontal-color.svg", "areaServed": [{"@type": "City", "name": "Bratislava"}, {"@type": "AdministrativeArea", "name": "Orava"}, {"@type": "Country", "name": "Slovensko"}, {"@type": "Country", "name": "Česko"}], "address": {"@type": "PostalAddress", "addressLocality": "Krivá", "addressRegion": "Orava", "addressCountry": "SK"}, "founder": {"@type": "Person", "name": "Michal Džubek"}, "knowsAbout": ["Shoptet", "Vlastné vyhľadávanie pre Shoptet", "E-shop na kľúč", "Prechod na Shoptet", "Prestavba e-shopu", "Rezervačný systém", "Firemné weby", "SEO", "Automatizácia e-shopu"]}</script>
-<meta name="theme-color" content="#EFE2D6">
-<meta name="format-detection" content="telephone=no">
-<link rel="preload" href="assets/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/fraunces-latin-full-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site-L24OW4KM.css">
-<script type="module" src="assets/js/main-UEGHLLNT.js"></script>
+<link rel="preload" href="assets/fonts/funnel-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/funnel-display-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/funnel-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site-MRIZVVFW.css">
+<script type="module" src="assets/js/main-5M55F3I7.js"></script>
 </head>
 <body>
 <a class="skip" href="#prace">Preskočiť na práce</a>
-<canvas id="world" aria-hidden="true"></canvas>
-<div class="veil" aria-hidden="true"></div>
-<div class="grain" aria-hidden="true"></div>
 
-<header class="nav wrap">
-  <a href="#top" class="nav-logo" aria-label="Mrkni, na začiatok"><img src="assets/brand/mrkni-horizontal-color.svg" alt="Mrkni" width="132" height="40"></a>
+<header class="nav" id="nav">
+  <a href="#top" class="nav-logo" aria-label="Mrkni, na začiatok">
+    <img class="nav-tile" src="assets/brand/mrkni-symbol-color.svg" alt="" width="44" height="44">
+    <img class="nav-word" src="assets/brand/mrkni-wordmark-ink.svg" alt="Mrkni" width="92" height="36">
+  </a>
   <nav aria-label="Hlavná navigácia">
-    <a class="u" href="#prace">Práce</a>
-    <a class="u" href="#sluzby">Služby</a>
-    <a class="u" href="#ako">Ako to funguje</a>
-    <a class="mag" data-mag="0.25" href="#kontakt"><span class="mag-in">Napísať mi</span></a>
+    <a class="lnk" href="#prace">Práce</a>
+    <a class="lnk" href="#cennik">Cenník</a>
+    <a class="lnk" href="#otazky">Otázky</a>
+    <a class="lnk tel" href="tel:+421944419284">+421 944 419 284</a>
+    <a class="btn small" href="#kontakt">Napísať mi</a>
   </nav>
 </header>
 
 <main id="top">
-  <section class="hero wrap" aria-labelledby="h1">
-    <div class="hero-fallback" aria-hidden="true"><img src="assets/brand/mrkni-symbol-animated.svg" alt="" width="320" height="320"></div>
-    <div class="hero-copy">
-      <p class="eyebrow" data-in style="--d:1">Shoptet špecialista · Bratislava a&nbsp;Orava</p>
-      <h1 id="h1" class="display">
-        <span class="line-mask"><span style="--d:1">E-shopy a&nbsp;weby,</span></span>
-        <span class="line-mask"><span style="--d:2"><em>na ktoré sa oplatí</em></span></span>
-        <span class="line-mask"><span style="--d:3">mrknúť.</span></span>
-      </h1>
-      <p class="lead" data-in style="--d:5">Staviam e-shopy na Shoptete a&nbsp;weby na mieru, od nápadu až po prvú objednávku. Tie, ktoré už bežia, prestavím na rýchlejšie a&nbsp;predajnejšie.</p>
-      <div class="cta" data-in style="--d:6">
-        <a class="mag" data-mag href="#prace"><span class="mag-in">Pozrieť práce <span class="arrow" aria-hidden="true">↓</span></span></a>
-        <a class="mag ghost" data-mag href="#kontakt"><span class="mag-in">Chcem ukážku</span></a>
+  <section class="hero" aria-labelledby="h1">
+    <div class="stage">
+      <div class="tile" id="tile">
+        <svg class="eyes" id="eyes" viewBox="62 92 134 50" aria-hidden="true" focusable="false">
+          <g class="eye" id="eyeL"><circle cx="88" cy="117" r="22"/><circle class="glint" cx="96" cy="108.5" r="4.6"/></g>
+          <g class="eye" id="eyeR"><circle cx="158" cy="117" r="22"/><circle class="glint" cx="166" cy="108.5" r="4.6"/></g>
+          <path class="lid" id="lid" d="M125.62 114.46Q128.26 118.5 131.8 121.77Q135.35 125.04 139.59 127.33Q143.83 129.63 148.5 130.82Q153.18 132 158 132Q162.82 132 167.5 130.82Q172.17 129.63 176.41 127.33Q180.65 125.04 184.2 121.77Q187.74 118.5 190.38 114.46Q192.64 110.99 191.79 106.94Q190.93 102.89 187.46 100.62Q183.99 98.36 179.94 99.21Q175.89 100.07 173.62 103.54Q171.04 107.5 166.88 109.75Q162.73 112 158 112Q153.27 112 149.12 109.75Q144.96 107.5 142.38 103.54Q140.11 100.07 136.06 99.22Q132.01 98.37 128.54 100.63Q125.07 102.89 124.22 106.94Q123.36 110.99 125.62 114.46Z"/>
+        </svg>
       </div>
-      <ul class="proof" data-in style="--d:7" aria-label="Zameranie">
-        <li>Shoptet špecialista</li><li>E-shopy na mieru</li><li>Weby na mieru</li><li>Prestavby e-shopov</li><li>Rezervačné systémy</li><li>SEO a&nbsp;popisy</li><li>Automatizácia</li>
-      </ul>
-    </div>
-    <p class="scroll-hint" data-in style="--d:8" aria-hidden="true"><span class="bar"></span>Skrolujte dnu</p>
-  </section>
-
-  <section class="through" aria-label="Prechod do prác">
-    <p class="through-line display">Vy máte čo&nbsp;ponúknuť.<br> <em>Ja postavím web,<br> ktorý to&nbsp;predá.</em></p>
-  </section>
-
-  <section id="prace" class="work wrap" aria-labelledby="work-h">
-    <header class="work-head">
-      <h2 id="work-h" class="display">Vybrané práce</h2>
-      <p class="count"><span class="count-hint">Prejdite myšou po náhľade, stránka sa zroluje · </span><span class="count-all" aria-hidden="true">07</span><span class="count-m" aria-hidden="true"><span class="count-now">1</span> / 7</span></p>
-    </header>
-    <ol class="work-list"><!--work-a-full-->
-<li class="work-item" data-side="l" style="--i:0;--w:58">
-  <a class="work-link" href="https://www.oramat.sk/" target="_blank" rel="noopener" data-bend-host>
-    <span class="work-num" aria-hidden="true">01</span>
-    <picture class="work-pic"><source media="(max-width: 767px)" srcset="assets/img/oramat-mf.webp" width="600" height="3692"><img data-bend data-full="assets/img/oramat-full.webp" src="assets/img/oramat.webp" alt="Úvodná stránka: ORAMAT a FiXMAT, spojovací materiál pre profesionálov" width="1400" height="875" loading="lazy" decoding="async"></picture>
-    <span class="work-meta"><span class="work-name">ORAMAT a&nbsp;FiXMAT</span><span class="work-type">E-shop SK a&nbsp;CZ · Spojovací materiál pre profesionálov</span><span class="work-go">Mrknúť na web <span aria-hidden="true">↗</span><span class="sr-only"> (otvorí sa v&nbsp;novom okne)</span></span></span>
-  </a>
-</li>
-<li class="work-item" data-side="r" style="--i:1;--w:46">
-  <a class="work-link" href="https://www.oravaelektro.sk/" target="_blank" rel="noopener" data-bend-host>
-    <span class="work-num" aria-hidden="true">02</span>
-    <picture class="work-pic"><source media="(max-width: 767px)" srcset="assets/img/oravaelektro-mf.webp" width="600" height="3692"><img data-bend data-full="assets/img/oravaelektro-full.webp" src="assets/img/oravaelektro.webp" alt="Úvodná stránka: Orava Elektro, elektronika pre domácnosť" width="1400" height="875" loading="lazy" decoding="async"></picture>
-    <span class="work-meta"><span class="work-name">Orava Elektro</span><span class="work-type">E-shop SK a&nbsp;CZ · Elektronika pre domácnosť</span><span class="work-go">Mrknúť na web <span aria-hidden="true">↗</span><span class="sr-only"> (otvorí sa v&nbsp;novom okne)</span></span></span>
-  </a>
-</li>
-<li class="work-item" data-side="l" style="--i:2;--w:54">
-  <a class="work-link" href="https://salonviki.sk/" target="_blank" rel="noopener" data-bend-host>
-    <span class="work-num" aria-hidden="true">03</span>
-    <picture class="work-pic"><source media="(max-width: 767px)" srcset="assets/img/salonviki-mf.webp" width="600" height="3692"><img data-bend data-full="assets/img/salonviki-full.webp" src="assets/img/salonviki.webp" alt="Úvodná stránka: Salón VIKI, kozmetický salón v Dolnom Kubíne" width="1400" height="875" loading="lazy" decoding="async"></picture>
-    <span class="work-meta"><span class="work-name">Salón VIKI</span><span class="work-type">Web s&nbsp;rezerváciou · Kozmetický salón v&nbsp;Dolnom Kubíne</span><span class="work-go">Mrknúť na web <span aria-hidden="true">↗</span><span class="sr-only"> (otvorí sa v&nbsp;novom okne)</span></span></span>
-  </a>
-</li>
-<li class="work-item" data-side="r" style="--i:3;--w:44">
-  <a class="work-link" href="https://www.nadoravou.sk/" target="_blank" rel="noopener" data-bend-host>
-    <span class="work-num" aria-hidden="true">04</span>
-    <picture class="work-pic"><source media="(max-width: 767px)" srcset="assets/img/nadoravou-mf.webp" width="600" height="3692"><img data-bend data-full="assets/img/nadoravou-full.webp" src="assets/img/nadoravou.webp" alt="Úvodná stránka: Nad Oravou, rezort s ubytovaním na Orave" width="1400" height="875" loading="lazy" decoding="async"></picture>
-    <span class="work-meta"><span class="work-name">Nad Oravou</span><span class="work-type">Web ubytovania · Rezort s&nbsp;ubytovaním na Orave</span><span class="work-go">Mrknúť na web <span aria-hidden="true">↗</span><span class="sr-only"> (otvorí sa v&nbsp;novom okne)</span></span></span>
-  </a>
-</li>
-<li class="work-item" data-side="l" style="--i:4;--w:60">
-  <a class="work-link" href="https://www.anduli.sk/" target="_blank" rel="noopener" data-bend-host>
-    <span class="work-num" aria-hidden="true">05</span>
-    <picture class="work-pic"><source media="(max-width: 767px)" srcset="assets/img/anduli-mf.webp" width="600" height="3692"><img data-bend data-full="assets/img/anduli-full.webp" src="assets/img/anduli.webp" alt="Úvodná stránka: ANDULI, dámska móda" width="1400" height="875" loading="lazy" decoding="async"></picture>
-    <span class="work-meta"><span class="work-name">ANDULI</span><span class="work-type">E-shop · Dámska móda</span><span class="work-go">Mrknúť na web <span aria-hidden="true">↗</span><span class="sr-only"> (otvorí sa v&nbsp;novom okne)</span></span></span>
-  </a>
-</li>
-<li class="work-item" data-side="r" style="--i:5;--w:48">
-  <a class="work-link" href="https://energo-web.vercel.app/" target="_blank" rel="noopener" data-bend-host>
-    <span class="work-num" aria-hidden="true">06</span>
-    <picture class="work-pic"><source media="(max-width: 767px)" srcset="assets/img/energo-mf.webp" width="600" height="3692"><img data-bend data-full="assets/img/energo-full.webp" src="assets/img/energo.webp" alt="Úvodná stránka: Energo, výmena kotlov a tepelné čerpadlá" width="1400" height="875" loading="lazy" decoding="async"></picture>
-    <span class="work-meta"><span class="work-name">Energo</span><span class="work-type">Ukážkový web · Výmena kotlov a&nbsp;tepelné čerpadlá</span><span class="work-go">Mrknúť na web <span aria-hidden="true">↗</span><span class="sr-only"> (otvorí sa v&nbsp;novom okne)</span></span></span>
-  </a>
-</li>
-<li class="work-item" data-side="l" style="--i:6;--w:52">
-  <a class="work-link" href="https://partyservisorava.sk/" target="_blank" rel="noopener" data-bend-host>
-    <span class="work-num" aria-hidden="true">07</span>
-    <picture class="work-pic"><source media="(max-width: 767px)" srcset="assets/img/partyservis-mf.webp" width="600" height="3692"><img data-bend data-full="assets/img/partyservis-full.webp" src="assets/img/partyservis.webp" alt="Úvodná stránka: Party Servis Orava, prenájom na oslavy a eventy" width="1400" height="875" loading="lazy" decoding="async"></picture>
-    <span class="work-meta"><span class="work-name">Party Servis Orava</span><span class="work-type">Firemný web · Prenájom na oslavy a&nbsp;eventy</span><span class="work-go">Mrknúť na web <span aria-hidden="true">↗</span><span class="sr-only"> (otvorí sa v&nbsp;novom okne)</span></span></span>
-  </a>
-</li>
-<!--/work-a-full--></ol>
-    <div class="work-bar" aria-hidden="true"><span></span></div>
-  </section>
-
-  <section id="sluzby" class="services" aria-labelledby="sluzby-h">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2 id="sluzby-h" class="display">Čo pre vás <em>urobím</em></h2>
-        <p class="sec-lead">Vyberte, čo potrebujete. E-shop postavím na Shoptete, web na mieru pre vašu firmu. A&nbsp;ak už niečo máte, prestavím to.</p>
+      <div class="hero-copy" id="heroCopy">
+        <h1 id="h1">Mrknite na svoj nový <br class="wide"><span class="swap"><span class="sr-only"><span class="nb">e-shop</span> alebo web</span><span class="swap-w" id="swap" aria-hidden="true"><span class="nb">e-shop</span></span></span> skôr, než zaplatíte.</h1>
+        <p class="lead">Staviam a&nbsp;prerábam <span class="nb">e-shopy</span> na Shoptete a&nbsp;firemné weby. Pošlite mi adresu a&nbsp;ukážku pripravím ešte pred dohodou.</p>
+        <form class="ask-form" id="askForm" action="#kontakt">
+          <label class="sr-only" for="askUrl">Adresa vášho webu alebo <span class="nb">e-shopu</span></label>
+          <input id="askUrl" name="web" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="vasafirma.sk">
+          <button class="btn" type="submit">Chcem ukážku zadarmo</button>
+        </form>
+        <p class="ask-note">Ešte nemáte web? <a href="#kontakt">Napíšte mi pár viet</a>.</p>
       </div>
-      <div class="svc-tabs"><!--services-tabs-->
-<div class="svc-switch" role="tablist" aria-label="Čo potrebujete">
-  <button type="button" role="tab" id="tab-eshop" aria-selected="true" aria-controls="svc-eshop">E-shop</button>
-  <button type="button" role="tab" id="tab-web" aria-selected="false" aria-controls="svc-web" tabindex="-1">Web</button>
-  <span class="svc-switch-pill" aria-hidden="true"></span>
-</div>
-<div class="svc-panel" id="svc-eshop" role="tabpanel" aria-labelledby="tab-eshop">
-<ol class="svc-list">
-<li class="svc" data-rv><div class="svc-top"><span class="svc-n">01</span><span class="svc-price">od 1 490 €</span></div><h3>E-shop na kľúč</h3><p>Od nápadu po prvú doručenú objednávku. Vzhľad, kategórie, filtre, import do 100 produktov, doprava, platby aj e-maily zákazníkom nastavím, otestujem a&nbsp;spustím.</p></li>
-<li class="svc" data-rv><div class="svc-top"><span class="svc-n">02</span><span class="svc-price">od 390 €</span></div><h3>Rýchla oprava mobilu a&nbsp;košíka</h3><p>Sticky tlačidlo do košíka, čitateľné ceny, prehľadné filtre na mobile a&nbsp;zrýchlenie obrázkov. Rýchly zásah hotový za pár dní.</p></li>
-<li class="svc" data-rv><div class="svc-top"><span class="svc-n">03</span><span class="svc-price">od 790 €</span></div><h3>Prestavba e-shopu</h3><p>Váš e-shop už beží, ale je pomalý alebo zastaraný? Zrýchlim ho, sprehľadním detail produktu a&nbsp;košík na mobile, aby z&nbsp;rovnakej návštevnosti chodilo viac objednávok.</p></li>
-<li class="svc" data-rv><div class="svc-top"><span class="svc-n">04</span><span class="svc-price">45 €/h · min. 300 €</span></div><h3>Shoptet na mieru</h3><p>Shoptet poznám do posledného nastavenia. Dorobím vlastné menu, filtre, prepínač rozmerov a&nbsp;balení alebo portál objednávky. <a class="u" href="/shoptet-na-mieru/">Viac o&nbsp;úpravách →</a></p></li>
-<li class="svc" data-rv><div class="svc-top"><span class="svc-n">05</span><span class="svc-price">od 690 €</span></div><h3>Vlastné vyhľadávanie</h3><p>Zákazník nájde tovar podľa kódu, rozmeru, preklepu aj synonyma. Jednorazovo bez mesačných poplatkov (oproti službám za 600–1 800 €/rok). <a class="u" href="/shoptet-vyhladavanie/">Vyskúšať ukážku →</a></p></li>
-<li class="svc" data-rv><div class="svc-top"><span class="svc-n">06</span><span class="svc-price">od 1 290 €</span></div><h3>Prechod na Shoptet</h3><p>Presuniem produkty, kategórie a&nbsp;zákazníkov z&nbsp;PrestaShopu, WooCommerce či starého systému so 301 presmerovaniami bez straty SEO. <a class="u" href="/prechod-na-shoptet/">Ako prebieha migrácia →</a></p></li>
-<li class="svc" data-rv><div class="svc-top"><span class="svc-n">07</span><span class="svc-price">od 240 € / feed</span></div><h3>Automatizácia a&nbsp;XML feedy</h3><p>Ceny a&nbsp;sklad od dodávateľa cez XML/API, oprava feedov pre Google Shopping a&nbsp;Heureku, import nových produktov. Nastavím raz a&nbsp;beží samo.</p></li>
-<li class="svc" data-rv><div class="svc-top"><span class="svc-n">08</span><span class="svc-price">od 590 €</span></div><h3>AI poradca</h3><p>Odpovedá zákazníkom priamo v&nbsp;e-shope a&nbsp;odporúča produkty a&nbsp;rozmery podľa vášho katalógu 24/7, aj keď práve nie ste pri počítači.</p></li>
-<li class="svc" data-rv><div class="svc-top"><span class="svc-n">09</span><span class="svc-price">od 490 € + produkty</span></div><h3>E-shop aj pre Česko</h3><p>Česká verzia s&nbsp;preloženými popismi (od 3,50 €/ks), cenami v&nbsp;korunách a&nbsp;českými dopravcami. Predávate na dvoch trhoch z&nbsp;jedného zázemia.</p></li>
-</ol>
-<p class="svc-note">Konečné ceny, nie som platiteľ DPH. Presnú cenu dostanete po krátkom hovore podľa rozsahu vášho projektu.</p>
-<p class="svc-cta">Potrebujete e-shop? <a class="u" href="#kontakt">Napíšte mi, čo predávate</a> alebo <a class="u" href="tel:+421944419284">zavolajte</a>.</p>
-</div>
-<div class="svc-panel" id="svc-web" role="tabpanel" aria-labelledby="tab-web" hidden>
-<ol class="svc-list">
-<li class="svc" data-rv><div class="svc-top"><span class="svc-n">01</span><span class="svc-price">od 890 €</span></div><h3>Web na mieru</h3><p>Navrhnem web podľa vašej firmy, nie zo šablóny (do 6 podstránok, menší do 3 podstránok od 690 €, landing page od 590 €). Rýchly na mobile, pre Bratislavu, Oravu aj celé SK. <a class="u" href="/tvorba-webu-bratislava-orava/">Príklady a&nbsp;postup →</a></p></li>
-<li class="svc" data-rv><div class="svc-top"><span class="svc-n">02</span><span class="svc-price">od 490 €</span></div><h3>Rezervačný systém</h3><p>Online rezervácia termínov alebo ubytovania priamo na vašom webe. Menej zmeškaných hovorov a&nbsp;objednávanie aj večer.</p></li>
-<li class="svc" data-rv><div class="svc-top"><span class="svc-n">03</span><span class="svc-price">od 290 €</span></div><h3>Lokálny balík Google + Vizitka</h3><p>Vyladený firemný profil na Googli, rýchla jednostránková vizitka a&nbsp;QR kartička na zbieranie Google recenzií do prevádzky.</p></li>
-<li class="svc" data-rv><div class="svc-top"><span class="svc-n">04</span><span class="svc-price">od 690 €</span></div><h3>Prestavba webu</h3><p>Starý alebo pomalý web prerobím na moderný a&nbsp;rýchly. Pôvodné adresy presmerujem, aby ste neprišli o&nbsp;pozície na Googli.</p></li>
-<li class="svc" data-rv><div class="svc-top"><span class="svc-n">05</span><span class="svc-price">45 €/h</span></div><h3>SEO a&nbsp;texty</h3><p>Texty, ktoré jasne povedia, čo robíte, a&nbsp;technické SEO, aby vás zákazníci našli na Googli aj v&nbsp;mapách.</p></li>
-<li class="svc" data-rv><div class="svc-top"><span class="svc-n">06</span><span class="svc-price">od 39 € / mes.</span></div><h3>Starostlivosť po spustení</h3><p>Web aktualizujem, zálohujem a&nbsp;doplním, keď pribudne nová služba, cenník alebo akcia (Shoptet od 49 €/mes., rozšírená 99 €/mes.).</p></li>
-</ol>
-<p class="svc-note">Konečné ceny, nie som platiteľ DPH. Presnú cenu dostanete po krátkom hovore podľa rozsahu vášho projektu.</p>
-<p class="svc-cta">Potrebujete web? <a class="u" href="#kontakt">Napíšte mi, čo robíte</a> alebo <a class="u" href="tel:+421944419284">zavolajte</a>.</p>
-</div>
-<!--/services-tabs--></div>
+      <div class="intro" id="intro">
+        <h2>Dobrý deň, som Michal.</h2>
+        <p>E-shopy a&nbsp;weby staviam sám. Od prvej ukážky až po poslednú opravu sa rozprávate priamo s&nbsp;tým, kto na nich pracuje.</p>
+      </div>
     </div>
   </section>
 
-  <section id="na-kluc" class="keys" aria-labelledby="kluc-h">
+  <section id="prace" class="work" aria-labelledby="prace-h">
     <div class="wrap">
-      <div class="sec-head">
-        <h2 id="kluc-h" class="display">E-shop <em>na kľúč</em></h2>
-        <p class="sec-lead">Od nápadu po prvú doručenú objednávku. Každý krok nastavím, urobím a&nbsp;zabezpečím ja, vy schvaľujete a&nbsp;dodávate tovar.</p>
+      <h2 id="prace-h" class="big">Toto už beží. Skúste si to.</h2>
+      <p class="under">Tri práce zblízka. Každý web si môžete hneď otvoriť a&nbsp;poklikať.</p>
+    </div>
+
+    <article class="case case-oramat" aria-labelledby="c1">
+      <div class="case-copy">
+        <h3 id="c1">Šesťtisíc výrobkov. Zákazníkovi stačí napísať rozmer.</h3>
+        <p>ORAMAT a&nbsp;FiXMAT predávajú spojovací materiál na Slovensku a&nbsp;v&nbsp;Česku. Na videu je ich skutočné vyhľadávanie.</p>
+        <ul class="did">
+          <li>Vlastné vyhľadávanie podľa rozmeru, kódu aj preklepu</li>
+          <li>Prepínač balení a&nbsp;kartónov priamo pri výrobku</li>
+          <li>Poradca Oskar, ktorý pomôže s&nbsp;výberom</li>
+          <li>Stav objednávky a&nbsp;vrátenie bez telefonovania</li>
+        </ul>
+        
+        <p class="go"><a class="btn line" href="https://www.oramat.sk/" target="_blank" rel="noopener">Otvoriť oramat.sk</a> <a class="btn line" href="https://www.fixmat.cz/" target="_blank" rel="noopener">Otvoriť fixmat.cz</a></p>
       </div>
-      <ol class="key-list"><!--keys-->
-<li class="key" data-rv><span class="key-n">01</span><h3>Nápad</h3><p>Prejdeme, čo predávate, komu a&nbsp;ako chcete posielať tovar.</p></li>
-<li class="key" data-rv><span class="key-n">02</span><h3>Návrh</h3><p>Navrhnem vzhľad e-shopu podľa vašej značky, najprv ako ukážku.</p></li>
-<li class="key" data-rv><span class="key-n">03</span><h3>Produkty</h3><p>Naplním kategórie, varianty, fotky a&nbsp;popisy, ručne alebo importom.</p></li>
-<li class="key" data-rv><span class="key-n">04</span><h3>Doprava a&nbsp;platby</h3><p>Nastavím dopravcov, platobnú bránu, faktúry a&nbsp;e-maily zákazníkom.</p></li>
-<li class="key" data-rv><span class="key-n">05</span><h3>SEO a&nbsp;rýchlosť</h3><p>Doladím texty, štruktúrované dáta a&nbsp;rýchlosť ešte pred spustením.</p></li>
-<li class="key" data-rv><span class="key-n">06</span><h3>Prvá objednávka</h3><p>Spustíme, otestujeme celý nákup a&nbsp;sledujem, kým k&nbsp;zákazníkovi nedorazí prvý balík.</p></li>
-<!--/keys--></ol>
+      <div class="phone"><video data-clip muted loop playsinline preload="none" poster="assets/media/oramat-poster.webp" width="540" height="1080" aria-label="Záznam z&nbsp;mobilu: po napísaní skrutka 6x100 sa v&nbsp;obchode ORAMAT zobrazí desať presných výsledkov"><source src="assets/media/oramat.mp4" type="video/mp4"></video></div>
+    </article>
+
+    <article class="case case-orava" aria-labelledby="c2">
+      <div class="case-copy">
+        <h3 id="c2">Jeden sortiment, dva trhy.</h3>
+        <p>Orava Elektro predáva domácu elektroniku po slovensky aj po česky. Posuňte deliacu čiaru a&nbsp;uvidíte oba obchody.</p>
+      </div>
+      <p class="cmp-tags" aria-hidden="true"><span>Slovensko</span><span>Česko</span></p>
+      <div class="cmp" id="cmp" style="--x:50%">
+        <img src="assets/media/orava-sk.webp" alt="Slovenský e-shop oravaelektro.sk" width="1600" height="867" loading="lazy" decoding="async">
+        <img class="cmp-top" src="assets/media/orava-cz.webp" alt="Český e-shop oravaelektro.cz" width="1600" height="867" loading="lazy" decoding="async">
+        <span class="cmp-bar" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <input type="range" min="0" max="100" value="50" aria-label="Porovnať slovenský a&nbsp;český e-shop">
+      </div>
+      <div class="case-foot">
+        <ul class="did">
+          <li>Popisy produktov v&nbsp;slovenčine aj češtine</li>
+          <li>Ceny v&nbsp;eurách a&nbsp;korunách, dopravcovia pre obe krajiny</li>
+          <li>Kategórie, bannery a&nbsp;obsah pre oba obchody</li>
+        </ul>
+        
+        <p class="go"><a class="btn line" href="https://www.oravaelektro.sk/" target="_blank" rel="noopener">Otvoriť oravaelektro.sk</a> <a class="btn line" href="https://www.oravaelektro.cz/" target="_blank" rel="noopener">Otvoriť oravaelektro.cz</a></p>
+      </div>
+    </article>
+
+    <article class="case case-viki" aria-labelledby="c3">
+      <div class="phone"><video data-clip muted loop playsinline preload="none" poster="assets/media/viki-poster.webp" width="500" height="1000" aria-label="Záznam z&nbsp;mobilu: výber procedúry, pracovníčky a&nbsp;voľného termínu v&nbsp;Salóne VIKI"><source src="assets/media/viki.mp4" type="video/mp4"></video></div>
+      <div class="case-copy">
+        <h3 id="c3">Termín sa dá vybrať aj o&nbsp;desiatej večer.</h3>
+        <p>Salón VIKI v&nbsp;Dolnom Kubíne má web s&nbsp;vlastnou rezerváciou. Klientka si vyberie procedúru, človeka aj čas a&nbsp;nemusí volať.</p>
+        <ul class="did">
+          <li>Voľné termíny podľa dĺžky procedúry</li>
+          <li>Doplnky k&nbsp;tej istej návšteve jedným ťuknutím</li>
+          <li>Vlastný kalendár v&nbsp;mobile pre pracovníčky</li>
+        </ul>
+        
+        <p class="go"><a class="btn line" href="https://salonviki.sk/" target="_blank" rel="noopener">Otvoriť salonviki.sk</a></p>
+      </div>
+    </article>
+
+    <div class="wrap more">
+      <h3 class="more-h">Ďalšie práce</h3>
+      <ul class="more-list"><li><a href="https://www.anduli.sk/" target="_blank" rel="noopener"><span class="pic" style="display:block"><img src="assets/media/anduli.webp" alt="Úvodná stránka ANDULI" width="1200" height="750" loading="lazy" decoding="async"></span><b>ANDULI</b><span>E-shop s dámskou módou</span></a></li>
+<li><a href="https://www.nadoravou.sk/" target="_blank" rel="noopener"><span class="pic" style="display:block"><img src="assets/media/nadoravou.webp" alt="Úvodná stránka Nad Oravou" width="1200" height="750" loading="lazy" decoding="async"></span><b>Nad Oravou</b><span>Web rezortu s ubytovaním</span></a></li>
+<li><a href="https://partyservisorava.sk/" target="_blank" rel="noopener"><span class="pic" style="display:block"><img src="assets/media/partyservis.webp" alt="Úvodná stránka Party Servis Orava" width="1200" height="750" loading="lazy" decoding="async"></span><b>Party Servis Orava</b><span>Web prenájmu na oslavy</span></a></li>
+<li><a href="https://energo-web.vercel.app/" target="_blank" rel="noopener"><span class="pic" style="display:block"><img src="assets/media/energo.webp" alt="Úvodná stránka Energo" width="1200" height="750" loading="lazy" decoding="async"></span><b>Energo</b><span>Ukážkový web, kúrenie a voda</span></a></li></ul>
     </div>
   </section>
 
-  <section id="shoptet" class="why" data-dark aria-labelledby="why-h">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2 id="why-h" class="display">Prečo staviam na <em>Shoptete</em></h2>
-        <p class="sec-lead">Server, zálohy a&nbsp;bezpečnosť rieši Shoptet, ja&nbsp;nastavím všetko ostatné. Vy sa venujete tovaru a&nbsp;zákazníkom.</p>
+  <section id="skuska" class="try" aria-labelledby="skuska-h">
+    <div class="wrap try-in">
+      <div class="try-head">
+        <h2 id="skuska-h" class="big">Napíšte to zle. Schválne.</h2>
+        <p class="under">Takto píšu zákazníci v&nbsp;mobile. Skúste si preklep, rozmer alebo slovo, ktoré sa v&nbsp;názve výrobku vôbec nenachádza.</p>
       </div>
-      <dl class="why-stats">
-        <div class="why-stat" data-rv><dt>50&nbsp;000</dt><dd>Takmer toľko <span class="nb">e-shopov</span> dnes beží na Shoptete.</dd></div>
-        <div class="why-stat" data-rv><dt>0&nbsp;%</dt><dd>z&nbsp;vášho obratu. Shoptetu platíte iba mesačný prenájom e-shopu.</dd></div>
-        <div class="why-stat" data-rv><dt>1&nbsp;mesiac</dt><dd>výpovedná lehota. Zmluva vás neviaže na roky.</dd></div>
+      <div class="try-box">
+        <label class="sr-only" for="tq">Hľadať v&nbsp;ukážkovom obchode</label>
+        <div class="try-field"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><input id="tq" type="search" value="milvauki vrtacka" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></div>
+        <div class="try-tips" role="group" aria-label="Skúste napríklad"><button type="button" data-q="milvauki vrtacka">milvauki vrtacka</button><button type="button" data-q="srub 6x100">srub 6x100</button><button type="button" data-q="kavovar">kavovar</button><button type="button" data-q="flaska pre babatko">flaska pre babatko</button></div>
+        <div class="try-cols">
+          <div class="try-col a"><p class="try-t">Hľadanie podľa presnej zhody</p><div id="ta"></div></div>
+          <div class="try-col b"><p class="try-t">Moje vyhľadávanie</p><div id="tb" aria-live="polite"></div></div>
+        </div>
+        <p class="try-note">Ukážka na 16 vymyslených výrobkoch, beží priamo na tejto stránke.</p>
+      </div>
+      <p class="try-cta">Vlastné vyhľadávanie pre Shoptet zaplatíte raz, <strong>od 690&nbsp;€</strong>, bez mesačného predplatného. <a href="/shoptet-vyhladavanie/">Ako to funguje a&nbsp;porovnanie cien</a></p>
+    </div>
+  </section>
+
+  <section id="cennik" class="price" aria-labelledby="cennik-h">
+    <span id="sluzby" class="anchor"></span><!-- stará kotva z odoslaných e-mailov -->
+    <div class="wrap">
+      <h2 id="cennik-h" class="big">Poskladajte si to. Cenu vidíte hneď.</h2>
+      <p class="under">Označte, čo potrebujete. Sú to konečné ceny „od“, nie som platiteľ DPH. Presnú sumu dostanete písomne ešte pred začiatkom.</p>
+      <div class="calc" id="calc">
+        <div class="calc-l">
+          <div class="seg" role="tablist" aria-label="Čo riešite"><button type="button" role="tab" id="t-mam" aria-controls="p-mam" aria-selected="true">Mám <span class="nb">e-shop</span></button><button type="button" role="tab" id="t-eshop" aria-controls="p-eshop" aria-selected="false">Chcem <span class="nb">e-shop</span></button><button type="button" role="tab" id="t-web" aria-controls="p-web" aria-selected="false">Chcem web</button></div>
+          <div class="items" id="p-mam" role="tabpanel" aria-labelledby="t-mam" data-project="Prestavba / úprava Shoptetu"><label class="item"><input type="checkbox" data-p="390" data-n="Rýchla oprava mobilu a košíka" data-l="od 390 €"><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>Rýchla oprava mobilu a košíka</b><em>od 390 €</em><small>Tlačidlo do košíka vždy po ruke, čitateľné ceny, prehľadné filtre a menšie obrázky.</small></label><label class="item"><input type="checkbox" data-p="790" data-n="Prestavba e-shopu" data-l="od 790 €" checked><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>Prestavba <span class="nb">e-shopu</span></b><em>od 790 €</em><small>Nový vzhľad, detail produktu, košík a rýchlosť na mobile.</small></label><label class="item"><input type="checkbox" data-p="690" data-n="Vlastné vyhľadávanie" data-l="od 690 €"><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>Vlastné vyhľadávanie</b><em>od 690 €</em><small>Nájde tovar podľa kódu, rozmeru, preklepu aj synonyma. Platíte raz.</small></label><label class="item"><input type="checkbox" data-p="490" data-n="Prepínač rozmerov, farieb a balení" data-l="od 490 €"><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>Prepínač rozmerov, farieb a balení</b><em>od 490 €</em><small>Zákazník prepne variant priamo pri výrobku a neblúdi v kategóriách.</small></label><label class="item"><input type="checkbox" data-p="590" data-n="AI poradca" data-l="od 590 €"><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>AI poradca</b><em>od 590 €</em><small>Odpovedá v <span class="nb">e-shope</span> a odporúča výrobky z vášho katalógu, aj v noci.</small></label><label class="item"><input type="checkbox" data-p="490" data-n="Portál objednávky a vrátenia" data-l="od 490 €"><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>Portál objednávky a vrátenia</b><em>od 490 €</em><small>Stav objednávky, faktúra a vrátenie bez telefonovania.</small></label><label class="item"><input type="checkbox" data-p="490" data-n="E-shop aj pre Česko" data-l="od 490 €" data-x="Popisy produktov sa rátajú podľa počtu."><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>E-shop aj pre Česko</b><em>od 490 €</em><small>Čeština, koruny a českí dopravcovia. Popisy produktov od 3,50 € za kus.</small></label><label class="item"><input type="checkbox" data-p="240" data-n="XML feed od dodávateľa alebo pre Heureku a Google" data-l="od 240 €"><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>XML feed od dodávateľa alebo pre Heureku a Google</b><em>od 240 €</em><small>Ceny a sklad sa aktualizujú samy. Každý ďalší feed 150 €.</small></label><label class="item"><input type="checkbox" data-p="1290" data-n="Prechod zo starého e-shopu na Shoptet" data-l="od 1 290 €"><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>Prechod zo starého <span class="nb">e-shopu</span> na Shoptet</b><em>od 1 290 €</em><small>Presuniem produkty, kategórie aj zákazníkov a presmerujem staré adresy.</small></label><p class="items-note">Drobné úpravy na mieru robím za 45 € na hodinu, najmenšia zákazka je 300 €.</p></div>
+<div class="items" id="p-eshop" role="tabpanel" aria-labelledby="t-eshop" data-project="Nový Shoptet e-shop na kľúč" hidden><label class="item"><input type="checkbox" data-p="1490" data-n="E-shop na kľúč" data-l="od 1 490 €" checked><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>E-shop na kľúč</b><em>od 1 490 €</em><small>Vzhľad, kategórie, import do 100 produktov, doprava, platby, e-maily a zaškolenie. Vy schvaľujete a dodáte tovar.</small></label><label class="item"><input type="checkbox" data-p="690" data-n="Vlastné vyhľadávanie" data-l="od 690 €"><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>Vlastné vyhľadávanie</b><em>od 690 €</em><small>Oplatí sa pri väčšom sortimente, kódoch a rozmeroch.</small></label><label class="item"><input type="checkbox" data-p="490" data-n="Prepínač rozmerov, farieb a balení" data-l="od 490 €"><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>Prepínač rozmerov, farieb a balení</b><em>od 490 €</em><small>Pre výrobky vo viacerých veľkostiach alebo baleniach.</small></label><label class="item"><input type="checkbox" data-p="590" data-n="AI poradca" data-l="od 590 €"><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>AI poradca</b><em>od 590 €</em><small>Poradí zákazníkovi s výberom priamo v <span class="nb">e-shope</span>.</small></label><label class="item"><input type="checkbox" data-p="490" data-n="Česká verzia" data-l="od 490 €" data-x="Popisy produktov sa rátajú podľa počtu."><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>Česká verzia</b><em>od 490 €</em><small>Čeština, koruny a českí dopravcovia. Popisy produktov od 3,50 € za kus.</small></label><label class="item"><input type="checkbox" data-p="180" data-n="Meranie návštevnosti a objednávok" data-l="od 180 €"><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>Meranie návštevnosti a objednávok</b><em>od 180 €</em><small>Google Analytics, Search Console a súhlas s cookies.</small></label><label class="item"><input type="checkbox" data-p="49" data-n="Starostlivosť po spustení" data-l="od 49 € mesačne" data-m="1"><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>Starostlivosť po spustení</b><em>od 49 € mesačne</em><small>Kontrola a drobné úpravy každý mesiac. Rozšírená je za 99 €.</small></label><p class="items-note">Mesačný prenájom Shoptetu, doménu a platené doplnky platíte priamo poskytovateľom.</p></div>
+<div class="items" id="p-web" role="tabpanel" aria-labelledby="t-web" data-project="Firemný web / rezervačný systém" hidden><label class="item"><input type="checkbox" data-p="890" data-n="Firemný web do 6 podstránok" data-l="od 890 €" data-g="w" checked><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>Firemný web do 6 podstránok</b><em>od 890 €</em><small>Dizajn podľa vašej firmy, dopytový formulár a základ pre Google.</small></label><label class="item"><input type="checkbox" data-p="690" data-n="Menší web do 3 podstránok" data-l="od 690 €" data-g="w"><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>Menší web do 3 podstránok</b><em>od 690 €</em><small>Pre živnostníka alebo prevádzku s jednou hlavnou službou.</small></label><label class="item"><input type="checkbox" data-p="590" data-n="Jedna stránka" data-l="od 590 €" data-g="w"><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>Jedna stránka</b><em>od 590 €</em><small>Jedna ponuka, jeden formulár, mapa a kontakt.</small></label><label class="item"><input type="checkbox" data-p="490" data-n="Rezervačný systém" data-l="od 490 €"><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>Rezervačný systém</b><em>od 490 €</em><small>Online termíny alebo ubytovanie priamo na vašom webe, s potvrdením e-mailom.</small></label><label class="item"><input type="checkbox" data-p="290" data-n="Google profil, vizitka a QR kartička" data-l="od 290 €"><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>Google profil, vizitka a QR kartička</b><em>od 290 €</em><small>Upravený profil v mapách a kartička, cez ktorú zákazník napíše recenziu.</small></label><label class="item"><input type="checkbox" data-p="180" data-n="Meranie návštevnosti a dopytov" data-l="od 180 €"><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>Meranie návštevnosti a dopytov</b><em>od 180 €</em><small>Google Analytics, Search Console a súhlas s cookies.</small></label><label class="item"><input type="checkbox" data-p="39" data-n="Starostlivosť po spustení" data-l="od 39 € mesačne" data-m="1"><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.5"/></svg></span><b>Starostlivosť po spustení</b><em>od 39 € mesačne</em><small>Aktualizácie, zálohy a drobné úpravy každý mesiac. Rozšírená je za 99 €.</small></label><p class="items-note">SEO, texty a ďalšie úpravy robím za 45 € na hodinu. Doménu a hosting platíte priamo poskytovateľom.</p></div>
+        </div>
+        <button type="button" class="calc-bar" id="calcBar"><span>Spolu od <strong id="barSum">0&nbsp;€</strong></span><span>Pozrieť výber</span></button>
+        <aside class="bill" id="bill" aria-label="Váš výber">
+          <div class="bill-in">
+            <p class="bill-h">Váš výber</p>
+            <ul id="billList"></ul>
+            <p class="bill-empty" id="billEmpty">Zatiaľ nič. Označte prvú položku.</p>
+            <div class="bill-sum" aria-live="polite"><span>Spolu od</span><strong id="billSum">0&nbsp;€</strong></div>
+            <p class="bill-extra" id="billExtra"></p>
+            <button type="button" class="btn full" id="billGo">Poslať tento výber</button>
+            <p class="bill-n">Nezáväzne. Najprv vám ukážem, ako by to vyzeralo.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="ako" class="how" aria-labelledby="ako-h">
+    <div class="wrap">
+      <h2 id="ako-h" class="big">Najprv ukážka. Potom peniaze.</h2>
+      <ol class="how-list">
+        <li><svg class="mini" viewBox="0 0 256 256" aria-hidden="true"><rect x="16" y="16" width="224" height="224" rx="60"/><g class="m-eyes look"><circle cx="88" cy="117" r="22"/><circle cx="158" cy="117" r="22"/></g></svg><h3>Pozriem sa</h3><p>Pošlete adresu alebo pár viet. Prejdem váš web na mobile aj počítači a&nbsp;zistím, kde zákazníci končia.</p></li>
+        <li><svg class="mini" viewBox="0 0 256 256" aria-hidden="true"><rect x="16" y="16" width="224" height="224" rx="60"/><g class="m-eyes wide"><circle cx="88" cy="117" r="30"/><circle cx="158" cy="117" r="30"/></g></svg><h3>Ukážem vám to</h3><p>Dostanete ukážku toho, čo by som zmenil. Zadarmo a&nbsp;bez záväzku. Keď sa vám nepáči, nič neplatíte.</p></li>
+        <li><svg class="mini" viewBox="0 0 256 256" aria-hidden="true"><rect x="16" y="16" width="224" height="224" rx="60"/><g class="m-eyes"><circle cx="88" cy="117" r="22"/><path d="M125.62 114.46Q128.26 118.5 131.8 121.77Q135.35 125.04 139.59 127.33Q143.83 129.63 148.5 130.82Q153.18 132 158 132Q162.82 132 167.5 130.82Q172.17 129.63 176.41 127.33Q180.65 125.04 184.2 121.77Q187.74 118.5 190.38 114.46Q192.64 110.99 191.79 106.94Q190.93 102.89 187.46 100.62Q183.99 98.36 179.94 99.21Q175.89 100.07 173.62 103.54Q171.04 107.5 166.88 109.75Q162.73 112 158 112Q153.27 112 149.12 109.75Q144.96 107.5 142.38 103.54Q140.11 100.07 136.06 99.22Q132.01 98.37 128.54 100.63Q125.07 102.89 124.22 106.94Q123.36 110.99 125.62 114.46Z"/></g></svg><h3>Postavím to</h3><p>Dohodneme rozsah, cenu a&nbsp;termín. Polovicu platíte pred začiatkom, polovicu po odovzdaní. Po spustení som na telefóne.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="shoptet" class="shop" aria-labelledby="shop-h">
+    <div class="wrap shop-in">
+      <div>
+        <h2 id="shop-h" class="mid">E-shopy staviam na Shoptete. Tu je dôvod.</h2>
+        <p>Server, zálohy a&nbsp;bezpečnosť rieši Shoptet, ja nastavím všetko ostatné. Packetu, poštu, platby kartou, Heureku, Google aj účtovníctvo v&nbsp;Pohode napojím priamo na <span class="nb">e-shop</span>.</p>
+        <p>Kde šablóna končí, dorobím funkcie na mieru. <a href="/shoptet-na-mieru/">Čo všetko sa dá</a> · <a href="/prechod-na-shoptet/">Ako prejsť zo starého <span class="nb">e-shopu</span></a></p>
+        <p class="src">Údaje podľa <a href="https://www.shoptet.sk/" target="_blank" rel="noopener">shoptet.sk</a>, november 2026.</p>
+      </div>
+      <dl>
+        <div><dt>0&nbsp;%</dt><dd>z&nbsp;vášho obratu. Shoptetu platíte iba mesačný prenájom.</dd></div>
+        <div><dt>1&nbsp;mesiac</dt><dd>je výpovedná lehota. Zmluva vás neviaže na roky.</dd></div>
+        <div><dt>50&nbsp;000</dt><dd>Takmer toľko <span class="nb">e-shopov</span> dnes na Shoptete beží.</dd></div>
       </dl>
-      <ul class="why-list">
-        <li class="why-item" data-rv><h3>Hosting a&nbsp;zálohy v&nbsp;cene</h3><p>Server, HTTPS certifikát aj pravidelné zálohy zabezpečuje Shoptet. Ďalší hosting neplatíte.</p></li>
-        <li class="why-item" data-rv><h3>Doprava bez prepisovania</h3><p>Packetu, Slovenskú poštu aj Balíkobot napojím priamo na e-shop.</p></li>
-        <li class="why-item" data-rv><h3>Platby kartou</h3><p>Platobnú bránu Shoptet Pay zapnete priamo v&nbsp;e-shope. Pridať sa dá aj PayPal.</p></li>
-        <li class="why-item" data-rv><h3>Heureka a&nbsp;Google</h3><p>Produkty pošlem do porovnávačov ako Heureka či Glami a&nbsp;do Googlu cez XML feed.</p></li>
-        <li class="why-item" data-rv><h3>Faktúry a&nbsp;Pohoda</h3><p>Faktúry vystavíte priamo v&nbsp;Shoptete, objednávky prenesiete do účtovného programu Pohoda.</p></li>
-        <li class="why-item" data-rv><h3>Predaj do Česka aj do&nbsp;zahraničia</h3><p>Ten istý e-shop jednoducho rozšírime o&nbsp;ďalší jazyk a&nbsp;menu. Ceny sa prepočítajú automaticky.</p></li>
-      </ul>
-      <p class="why-more">Kde šablóna Shoptetu končí, dorobím vlastné funkcie na mieru.</p>
-      <p class="why-src">Údaje podľa <a class="u" href="https://www.shoptet.sk/" target="_blank" rel="noopener">shoptet.sk</a>, november 2026.</p>
     </div>
   </section>
 
-  <section id="da-sa" class="asks" aria-labelledby="dasa-h">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2 id="dasa-h" class="display">Dá sa to?</h2>
-        <p class="sec-lead">Shoptet aj weby upravujem na mieru. Povedzte, čo potrebujete, a&nbsp;nájdem riešenie.</p>
+  <section id="otazky" class="faq" aria-labelledby="otazky-h">
+    <div class="wrap faq-in">
+      <div class="faq-head">
+        <h2 id="otazky-h" class="big">Skôr než napíšete</h2>
+        <p class="under">Som z&nbsp;Krivej na Orave a&nbsp;dva až tri dni v&nbsp;týždni som v&nbsp;Bratislave. Môžeme sa stretnúť aj osobne.</p>
       </div>
-      <ul class="ask-list"><!--asks-->
-<li class="ask" data-rv><span class="ask-q">Navrhnúť vzhľad, ktorý sedí k&nbsp;vašej značke?</span><span class="ask-a">Dá.</span></li>
-<li class="ask" data-rv><span class="ask-q">Doplniť funkcie, ktoré šablóna nemá?</span><span class="ask-a">Dá.</span></li>
-<li class="ask" data-rv><span class="ask-q">Prepojiť e-shop s&nbsp;dodávateľmi, skladom a&nbsp;účtovníctvom?</span><span class="ask-a">Dá.</span></li>
-<li class="ask" data-rv><span class="ask-q">Zautomatizovať prácu, ktorú dnes robíte ručne?</span><span class="ask-a">Dá.</span></li>
-<li class="ask" data-rv><span class="ask-q">Predávať vo viacerých jazykoch a&nbsp;krajinách?</span><span class="ask-a">Dá.</span></li>
-<li class="ask" data-rv><span class="ask-q">Prijímať rezervácie, dopyty a&nbsp;objednávky cez web?</span><span class="ask-a">Dá.</span></li>
-<li class="ask" data-rv><span class="ask-q">Prerobiť starý e-shop alebo web na nový?</span><span class="ask-a">Dá.</span></li>
-<!--/asks--></ul>
-      <p class="ask-more">Vaša požiadavka tu nie je? <a class="u" href="#kontakt">Napíšte mi ju</a> a&nbsp;do odpovede pridám, ako by som ju riešil.</p>
-    </div>
-  </section>
-
-  <section id="ako" class="steps" aria-labelledby="ako-h">
-    <div class="wrap">
-      <h2 id="ako-h" class="display">Ako to funguje</h2>
-      <ol class="step-list"><!--steps-->
-<li class="step"><span class="step-n">01</span><h3>Mrknem na váš web</h3><p>Pozriem, čo vám dnes funguje a&nbsp;kde zákazníci odchádzajú bez nákupu.</p></li>
-<li class="step"><span class="step-n">02</span><h3>Pošlem ukážku</h3><p>Ešte pred dohodou a&nbsp;bez záväzku uvidíte, ako by mohol vyzerať váš nový e-shop alebo web.</p></li>
-<li class="step"><span class="step-n">03</span><h3>Postavíme ho</h3><p>Keď sa vám ukážka páči, dotiahnem ho až do spustenia a&nbsp;postarám sa oň aj potom.</p></li>
-<!--/steps--></ol>
+      <div class="faq-list">
+        <details open><summary>Koľko stojí ukážka?</summary><p>Nič. Pozriem váš web alebo <span class="nb">e-shop</span> a&nbsp;pripravím krátku ukážku toho, čo by som zmenil. Ak sa vám nepáči, nič neplatíte.</p></details>
+        <details><summary>Ako sa platí?</summary><p>Polovicu pred začiatkom, polovicu po odovzdaní. Rozsah a&nbsp;cenu máte vopred písomne. Práce navyše robím, až keď ich odsúhlasíte.</p></details>
+        <details><summary>Čo keď sa po spustení niečo pokazí?</summary><p>30 dní po odovzdaní opravím chyby svojej práce bezplatne. Potom si môžete zvoliť mesačnú starostlivosť alebo platiť iba za konkrétnu úpravu.</p></details>
+        <details><summary>Koľko pripomienok môžem mať?</summary><p>V&nbsp;cene sú dve kolá pripomienok. Ďalšie zmeny účtujem 45&nbsp;€ za hodinu a&nbsp;vždy vopred poviem, koľko budú stáť.</p></details>
+        <details><summary>Komu web patrí?</summary><p>Vám. Po doplatení dostanete všetky prístupy aj zdrojové súbory. Na odovzdaní vám vo videu ukážem, ako si obsah upravíte sami.</p></details>
+        <details><summary>Čo potrebujete odo mňa?</summary><p>Prístup do administrácie, logo, fotky a&nbsp;texty, ktoré máte. Chýbajúce veci si prejdeme na začiatku, aby vás počas práce nič nezdržalo.</p></details>
+      </div>
     </div>
   </section>
 
   <section id="kontakt" class="contact" aria-labelledby="kontakt-h">
-    <div class="wrap">
-      <img class="contact-mark" src="assets/brand/mrkni-symbol-animated.svg" alt="" width="96" height="96">
-      <h2 id="kontakt-h" class="display">Mrknime spolu<br>na <em>váš</em> web.</h2>
-      <p class="contact-lead">Pošlite odkaz na váš e-shop alebo pár viet o&nbsp;tom, čo potrebujete. Odpíšem osobne a&nbsp;navrhnem, ako ďalej.</p>
-      <a class="mail" href="mailto:info@mrkni.sk">info@mrkni.sk</a>
-      <dl class="facts">
-        <div><dt>Telefón</dt><dd><a class="u" href="tel:+421944419284">+421 944 419 284</a> · <a class="u" href="https://wa.me/421944419284" target="_blank" rel="noopener">WhatsApp</a></dd></div>
-        <div><dt>Kde</dt><dd>Orava a&nbsp;Bratislava · celé SK a&nbsp;CZ</dd></div>
-        <div><dt>Na Orave je</dt><dd><span id="clock">--:--</span></dd></div>
-      </dl>
+    <div class="wrap contact-in">
+      <div class="contact-l">
+        <svg class="eyes eyes2" id="eyes2" viewBox="62 92 134 50" aria-hidden="true" focusable="false"><g class="eye"><circle cx="88" cy="117" r="22"/><circle class="glint" cx="96" cy="108.5" r="4.6"/></g><g class="eye"><circle cx="158" cy="117" r="22"/><circle class="glint" cx="166" cy="108.5" r="4.6"/></g><path class="lid" d="M125.62 114.46Q128.26 118.5 131.8 121.77Q135.35 125.04 139.59 127.33Q143.83 129.63 148.5 130.82Q153.18 132 158 132Q162.82 132 167.5 130.82Q172.17 129.63 176.41 127.33Q180.65 125.04 184.2 121.77Q187.74 118.5 190.38 114.46Q192.64 110.99 191.79 106.94Q190.93 102.89 187.46 100.62Q183.99 98.36 179.94 99.21Q175.89 100.07 173.62 103.54Q171.04 107.5 166.88 109.75Q162.73 112 158 112Q153.27 112 149.12 109.75Q144.96 107.5 142.38 103.54Q140.11 100.07 136.06 99.22Q132.01 98.37 128.54 100.63Q125.07 102.89 124.22 106.94Q123.36 110.99 125.62 114.46Z"/></svg>
+        <h2 id="kontakt-h" class="big">Mrkneme spolu na váš web?</h2>
+        <p class="under">Odpíšem vám osobne a&nbsp;navrhnem, ako ďalej.</p>
+        <ul class="ways">
+          <li><a href="tel:+421944419284">+421 944 419 284</a></li>
+          <li><a href="https://wa.me/421944419284" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:info@mrkni.sk">info@mrkni.sk</a></li>
+        </ul>
+      </div>
       <form id="contact-form" class="cform" aria-label="Krátky dopyt">
-        <div class="cform-row">
-          <label><span>Meno</span><input type="text" name="name" required maxlength="120" autocomplete="name" placeholder="Vaše meno"></label>
-          <label><span>E-mail alebo telefón</span><input type="text" name="contact" required maxlength="160" autocapitalize="off" spellcheck="false" placeholder="meno@firma.sk alebo +421…"></label>
-        </div>
+        <label><span>Meno</span><input type="text" name="name" required maxlength="120" autocomplete="name"></label>
+        <label><span>E-mail alebo telefón</span><input type="text" name="contact" required maxlength="160" autocapitalize="off" spellcheck="false"></label>
         <label><span>Čo potrebujete</span>
           <select name="project">
-            <option value="Rýchla oprava mobilu a košíka">Rýchla oprava mobilu a&nbsp;košíka (od 390 €)</option>
-            <option value="Prestavba / úprava Shoptetu">Prestavba alebo úprava Shoptetu</option>
-            <option value="Nový Shoptet e-shop na kľúč">Nový Shoptet e-shop na kľúč</option>
-            <option value="Česká verzia e-shopu / feedy">Česká verzia e-shopu / XML feedy</option>
-            <option value="Prechod na Shoptet">Prechod zo starého e-shopu na Shoptet</option>
-            <option value="Funkcia na mieru">Vyhľadávanie, AI poradca alebo iná funkcia</option>
+            <option value="Prestavba / úprava Shoptetu">Prestavba alebo úprava e-shopu</option>
+            <option value="Nový Shoptet e-shop na kľúč">Nový e-shop na kľúč</option>
             <option value="Firemný web / rezervačný systém">Firemný web alebo rezervačný systém</option>
+            <option value="Rýchla oprava mobilu a košíka">Rýchla oprava mobilu a&nbsp;košíka</option>
+            <option value="Funkcia na mieru">Vyhľadávanie, AI poradca alebo iná funkcia</option>
+            <option value="Česká verzia e-shopu / feedy">Česká verzia e-shopu alebo XML feedy</option>
+            <option value="Prechod na Shoptet">Prechod zo starého e-shopu na Shoptet</option>
             <option value="Mesačná starostlivosť">Mesačná starostlivosť</option>
           </select>
         </label>
-        <label><span>Odkaz na web a&nbsp;pár viet</span><textarea name="message" rows="3" required maxlength="4000" placeholder="Napíšte odkaz na váš súčasný web alebo čo potrebujete vyriešiť…"></textarea></label>
+        <label><span>Adresa webu a&nbsp;pár viet</span><textarea name="message" rows="5" required maxlength="4000"></textarea></label>
         <div class="cform-trap" aria-hidden="true"><label>Toto pole nevypĺňajte<input type="text" name="firma_web" tabindex="-1" autocomplete="off"></label></div>
-        <div class="cform-foot">
-          <button type="submit" class="mag light" data-mag><span class="mag-in">Poslať dopyt <span class="arrow" aria-hidden="true">→</span></span></button>
-          <p class="form-status" role="status" aria-live="polite"></p>
-        </div>
-        <p class="cform-note">Údaje použijem iba na odpoveď. Viac v <a href="/ochrana-osobnych-udajov/">ochrane osobných údajov</a>.</p>
+        <button type="submit" class="btn full">Poslať dopyt</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+        <p class="cform-note">Údaje použijem iba na odpoveď. Viac v&nbsp;<a href="/ochrana-osobnych-udajov/">ochrane osobných údajov</a>.</p>
       </form>
     </div>
-    <footer class="foot wrap">
-      <span>© 2026 Mrkni · Michal Džubek · Krivá 108, 027&nbsp;55 Krivá · IČO 57938521 · DIČ 1130377435 · Nie som platiteľ DPH · Staviam na platforme <a class="u" href="https://www.shoptet.sk/" target="_blank" rel="noopener">Shoptet</a></span>
-      <nav aria-label="Služby a podstránky" style="display:flex;flex-wrap:wrap;gap:12px 18px">
-        <a class="u" href="/shoptet-vyhladavanie/">Vyhľadávanie</a>
-        <a class="u" href="/shoptet-na-mieru/">Shoptet na mieru</a>
-        <a class="u" href="/prechod-na-shoptet/">Prechod na Shoptet</a>
-        <a class="u" href="/tvorba-webu-bratislava-orava/">Weby BA a&nbsp;Orava</a>
-        <a class="u" href="/ochrana-osobnych-udajov/">Ochrana údajov</a>
-      </nav>
-      <a class="u" href="#top">Späť hore ↑</a>
-    </footer>
   </section>
 </main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>© 2026 Mrkni · Michal Džubek<br>Krivá 108, 027&nbsp;55 Krivá<br>IČO 57938521 · DIČ 1130377435<br>Nie som platiteľ DPH</p>
+    <nav aria-label="Služby a&nbsp;podstránky">
+      <a href="/shoptet-vyhladavanie/">Vyhľadávanie pre Shoptet</a>
+      <a href="/shoptet-na-mieru/">Shoptet na mieru</a>
+      <a href="/prechod-na-shoptet/">Prechod na Shoptet</a>
+      <a href="/tvorba-webu-bratislava-orava/">Weby pre Bratislavu a&nbsp;Oravu</a>
+      <a href="/cz/vyhledavani-pro-shoptet/" hreflang="cs" lang="cs">Pro české <span class="nb">e-shopy</span></a>
+      <a href="/ochrana-osobnych-udajov/">Ochrana osobných údajov</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>
