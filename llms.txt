@@ -4,10 +4,10 @@
 
 ## Služby
 
-- [Vlastné vyhľadávanie pre Shoptet bez mesačných poplatkov](https://mrkni.sk/shoptet-vyhladavanie/): Bleskové vyhľadávanie pre Shoptet e-shopy. Zvláda preklepy, synonymá, kódy a rozmery. Jednorazovo od 690 € bez mesačných poplatkov ako Luigi's Box či Doofinder.
+- [Vlastné vyhľadávanie pre Shoptet bez mesačných poplatkov](https://mrkni.sk/shoptet-vyhladavanie/): Vlastné vyhľadávanie pre Shoptet. Nájde tovar aj s preklepom, podľa kódu a rozmeru. Zaplatíte raz, od 690 €. Ukážka na vašich výrobkoch zadarmo.
 - [Shoptet na mieru: úpravy, prepínač variantov a AI poradca](https://mrkni.sk/shoptet-na-mieru/): Úpravy Shoptetu na mieru pre slovenské a české e-shopy. Rýchla oprava mobilu od 390 €, prepínač rozmerov od 490 €, AI poradca od 590 € a XML feedy.
-- [Prechod na Shoptet z PrestaShopu a WooCommerce s presmerovaním](https://mrkni.sk/prechod-na-shoptet/): Bezpečná migrácia starého e-shopu na Shoptet od 1 290 €. Presun produktov, kategórií, zákazníkov a 301 presmerovania pre Google.
-- [Tvorba webstránok na mieru a rezervácie · celé Slovensko](https://mrkni.sk/tvorba-webov/): Rýchle firemné weby na mieru, online rezervačné systémy od 490 € a lokálny balík Google + Vizitka od 290 €. Pre firmy z celého Slovenska.
+- [Prechod na Shoptet z PrestaShopu a WooCommerce s presmerovaním](https://mrkni.sk/prechod-na-shoptet/): Presun starého e-shopu na Shoptet od 1 290 €: produkty, kategórie, zákazníci aj presmerovanie starých adries pre Google. Rozpis a cenu dostanete vopred.
+- [Tvorba webstránok na mieru a rezervácie · celé Slovensko](https://mrkni.sk/tvorba-webov/): Firemné weby na mieru od 590 €, online rezervácie od 490 € a úprava profilu na Googli od 290 €. Ukážku uvidíte ešte pred dohodou. Pre celé Slovensko.
 - [Vyhledávání pro Shoptet bez měsíčního předplatného](https://mrkni.sk/cz/vyhledavani-pro-shoptet/): Vlastní vyhledávání pro e-shopy na Shoptetu. Najde zboží i s překlepem, podle kódu a rozměru. Zaplatíte jednou, od 690 €. Ukázka na vašich produktech zdarma.
 
 ## Ďalšie
