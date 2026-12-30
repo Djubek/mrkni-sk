@@ -1,14 +1,17 @@
 # Mrkni
 
-> Michal Džubek navrhuje, stavia a programuje e-shopy na Shoptete a firemné weby pre Slovensko a Česko. Ukážka pred dohodou je zadarmo. Kontakt: info@mrkni.sk, +421 944 419 284.
+> Michal Džubek navrhuje, stavia a programuje weby a e-shopy pre firmy a živnostníkov z celého Slovenska, e-shopy aj pre Česko. Ukážka pred dohodou je zadarmo. Kontakt: info@mrkni.sk, +421 944 419 284.
 
 ## Služby
 
-- [Vlastné vyhľadávanie pre Shoptet bez mesačných poplatkov](https://mrkni.sk/shoptet-vyhladavanie/): Vlastné vyhľadávanie pre Shoptet. Nájde tovar aj s preklepom, podľa kódu a rozmeru. Zaplatíte raz, od 690 €. Ukážka na vašich výrobkoch zadarmo.
+- [Vlastné vyhľadávanie pre Shoptet bez predplatného](https://mrkni.sk/shoptet-vyhladavanie/): Vlastné vyhľadávanie pre Shoptet. Zákazník nájde tovar aj s preklepom, podľa kódu či rozmeru. Od 690 €, bez mesačného predplatného. Ukážka zadarmo.
 - [Shoptet na mieru: úpravy, prepínač variantov a AI poradca](https://mrkni.sk/shoptet-na-mieru/): Úpravy Shoptetu na mieru pre slovenské a české e-shopy. Rýchla oprava mobilu od 390 €, prepínač rozmerov od 490 €, AI poradca od 590 € a XML feedy.
-- [Prechod na Shoptet z PrestaShopu a WooCommerce s presmerovaním](https://mrkni.sk/prechod-na-shoptet/): Presun starého e-shopu na Shoptet od 1 290 €: produkty, kategórie, zákazníci aj presmerovanie starých adries pre Google. Rozpis a cenu dostanete vopred.
-- [Tvorba webstránok na mieru a rezervácie · celé Slovensko](https://mrkni.sk/tvorba-webov/): Firemné weby na mieru od 590 €, online rezervácie od 490 € a úprava profilu na Googli od 290 €. Ukážku uvidíte ešte pred dohodou. Pre celé Slovensko.
-- [Vyhledávání pro Shoptet bez měsíčního předplatného](https://mrkni.sk/cz/vyhledavani-pro-shoptet/): Vlastní vyhledávání pro e-shopy na Shoptetu. Najde zboží i s překlepem, podle kódu a rozměru. Zaplatíte jednou, od 690 €. Ukázka na vašich produktech zdarma.
+- [Prechod na Shoptet z PrestaShopu a WooCommerce s presmerovaním](https://mrkni.sk/prechod-na-shoptet/): Presun e-shopu na Shoptet od 1 490 €: produkty, kategórie, zákazníci aj presmerovanie starých adries pre Google. Rozpis a cenu dostanete vopred.
+- [Tvorba web stránok pre firmy a živnostníkov](https://mrkni.sk/tvorba-webov/): Tvorba web stránok na mieru pre každý odbor, od 490 €. Vzhľad navrhnem podľa vašej firmy a ukážku uvidíte ešte pred zaplatením. Celé Slovensko.
+- [Tvorba e-shopu na Shoptete na kľúč od 1 490 €](https://mrkni.sk/tvorba-eshopov/): E-shop na Shoptete pripravený na prvú objednávku: vzhľad, do 100 produktov, doprava, platby aj zaškolenie. Od 1 490 €, ukážka pred zaplatením.
+- [Koľko stojí webstránka? Ceny z 15 slovenských cenníkov](https://mrkni.sk/kolko-stoji-web/): Jedna stránka sa na Slovensku začína okolo 445 €, firemný web okolo 770 €, e-shop okolo 1 520 €. Porovnanie 15 cenníkov z decembra 2026.
+- [Michal Džubek, tvorba webov a e-shopov](https://mrkni.sk/o-mne/): Mrkni je Michal Džubek z Oravy. Weby a e-shopy pre firmy z celého Slovenska navrhujem, staviam aj programujem sám. Píšete si priamo so mnou.
+- [Vyhledávání pro Shoptet bez měsíčního předplatného](https://mrkni.sk/cz/vyhledavani-pro-shoptet/): Vyhledávání pro e-shopy na Shoptetu. Najde zboží i s překlepem, podle kódu a rozměru. Od 690 €, bez měsíčního předplatného. Ukázka zdarma.
 
 ## Ďalšie
 
